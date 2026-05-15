@@ -1,0 +1,301 @@
+Employee_ID,Age,Gender,Department,Years_of_Experience,Monthly_Salary,Work_Hours_Per_Week,Job_Satisfaction_Score,Education_Level,Attrition
+E001,25,Female,Sales,26,54937,33,1,PhD,Yes
+E002,56,Female,IT,3,40927,34,6,Master,Yes
+E003,37,Male,Sales,27,31483,58,10,PhD,Yes
+E004,26,Male,IT,28,33374,58,1,High School,Yes
+E005,31,Male,Sales,18,76444,48,8,Master,No
+E006,52,Male,IT,21,88376,55,8,Bachelor,No
+E007,60,Female,Sales,25,104692,46,7,PhD,No
+E008,55,Female,IT,32,24173,57,3,High School,Yes
+E009,53,Female,HR,21,64160,47,7,High School,Yes
+E010,51,Female,Marketing,21,22137,36,10,High School,No
+E011,45,Male,IT,14,73178,47,9,High School,No
+E012,40,Female,HR,34,83414,35,3,PhD,Yes
+E013,46,Female,Sales,0,37659,44,4,High School,Yes
+E014,38,Female,IT,27,103134,43,1,High School,Yes
+E015,26,Female,Sales,5,76780,58,1,PhD,Yes
+E016,26,Female,Sales,20,54411,60,8,High School,Yes
+E017,57,Female,Finance,22,23118,50,3,PhD,Yes
+E018,26,Male,IT,15,117532,32,1,PhD,Yes
+E019,56,Female,HR,18,71020,41,3,Master,Yes
+E020,55,Male,HR,24,76646,31,3,PhD,Yes
+E021,23,Female,Finance,28,59820,43,1,Bachelor,Yes
+E022,55,Female,Marketing,32,92951,34,6,High School,No
+E023,56,Female,HR,21,32170,38,9,Bachelor,No
+E024,35,Female,IT,25,25639,60,9,High School,Yes
+E025,34,Male,Sales,12,55160,48,4,High School,Yes
+E026,60,Female,Sales,21,92683,47,3,Bachelor,Yes
+E027,52,Female,Finance,1,53666,52,10,PhD,No
+E028,43,Female,HR,32,36528,49,1,PhD,Yes
+E029,43,Male,Sales,23,80392,41,7,Master,No
+E030,44,Male,Finance,21,118790,36,3,PhD,Yes
+E031,25,Female,Finance,32,54796,56,3,PhD,Yes
+E032,45,Male,IT,7,54788,46,10,Master,No
+E033,25,Female,Sales,24,59126,33,8,Master,No
+E034,37,Female,IT,28,93762,48,6,Bachelor,Yes
+E035,51,Female,IT,3,43882,33,1,PhD,Yes
+E036,53,Male,Finance,34,25604,45,9,Bachelor,Yes
+E037,42,Female,HR,2,80739,46,10,Master,No
+E038,59,Male,IT,24,49828,52,2,Master,Yes
+E039,40,Male,Finance,22,75702,31,10,High School,No
+E040,53,Male,HR,2,55317,46,3,Bachelor,Yes
+E041,41,Female,Finance,14,57020,46,2,High School,Yes
+E042,50,Female,HR,33,28883,50,7,PhD,Yes
+E043,50,Male,Sales,27,119837,50,7,Master,No
+E044,31,Female,HR,12,47738,37,1,Bachelor,Yes
+E045,35,Male,Finance,1,21436,43,6,High School,Yes
+E046,24,Male,Finance,18,44369,39,2,Master,Yes
+E047,42,Male,Marketing,1,118128,41,3,PhD,Yes
+E048,36,Female,HR,32,106824,59,7,PhD,Yes
+E049,57,Male,Finance,4,85134,57,1,Master,Yes
+E050,30,Female,Sales,8,35991,44,6,High School,Yes
+E051,50,Female,IT,23,47967,42,1,High School,Yes
+E052,54,Male,Marketing,20,116486,32,4,PhD,No
+E053,33,Female,HR,30,38425,57,1,Bachelor,Yes
+E054,27,Female,Sales,6,39190,37,8,PhD,No
+E055,34,Female,Sales,3,39883,33,8,High School,No
+E056,30,Male,IT,28,47046,56,4,Bachelor,Yes
+E057,49,Female,HR,5,108509,30,5,Master,No
+E058,47,Female,HR,3,27596,47,2,High School,Yes
+E059,37,Female,HR,8,93051,55,1,Master,Yes
+E060,48,Female,IT,8,74639,58,1,Master,Yes
+E061,44,Female,Sales,22,86369,54,1,Master,Yes
+E062,27,Female,HR,20,78290,57,2,Bachelor,Yes
+E063,47,Male,HR,13,114672,41,7,PhD,No
+E064,40,Male,Finance,1,54126,53,1,Bachelor,Yes
+E065,34,Female,HR,6,37875,52,10,High School,No
+E066,39,Male,Sales,23,27442,59,5,Master,Yes
+E067,30,Female,Finance,5,101405,38,9,High School,No
+E068,56,Male,IT,18,103622,57,5,PhD,Yes
+E069,37,Male,Sales,7,101175,33,8,PhD,No
+E070,44,Male,HR,24,20045,43,4,Bachelor,Yes
+E071,22,Female,HR,5,42891,47,5,PhD,Yes
+E072,32,Female,IT,4,23123,33,10,PhD,No
+E073,39,Male,Marketing,12,60675,39,10,Master,No
+E074,23,Male,IT,18,46209,43,4,PhD,Yes
+E075,24,Female,Sales,9,42302,51,1,Bachelor,Yes
+E076,26,Female,Marketing,12,72523,48,7,Master,No
+E077,26,Male,Sales,28,25600,60,9,Master,Yes
+E078,23,Male,Sales,9,104387,46,2,High School,Yes
+E079,48,Female,Marketing,24,63746,51,3,PhD,Yes
+E080,49,Male,Sales,2,48310,34,3,Master,Yes
+E081,45,Female,IT,18,73867,57,3,High School,Yes
+E082,22,Male,Marketing,6,79512,59,4,PhD,Yes
+E083,23,Female,IT,29,68952,50,5,Master,Yes
+E084,34,Male,Sales,23,26866,48,2,PhD,Yes
+E085,45,Female,HR,6,106154,49,2,Bachelor,Yes
+E086,58,Female,HR,32,109080,52,2,PhD,Yes
+E087,55,Male,Marketing,31,63941,40,10,PhD,No
+E088,39,Female,Finance,11,50838,33,1,Bachelor,Yes
+E089,45,Male,HR,9,105071,35,7,Bachelor,No
+E090,57,Male,Marketing,11,83688,46,1,PhD,Yes
+E091,31,Female,IT,32,103684,44,4,High School,Yes
+E092,49,Female,Finance,20,26197,50,7,PhD,Yes
+E093,27,Female,Finance,29,21896,33,1,Master,Yes
+E094,45,Female,HR,35,111087,51,9,PhD,No
+E095,59,Female,HR,2,44202,34,8,Bachelor,No
+E096,52,Female,Sales,22,105069,59,3,Master,Yes
+E097,44,Female,Sales,22,46978,55,1,High School,Yes
+E098,57,Male,Marketing,0,98636,45,9,PhD,No
+E099,47,Female,Sales,12,44045,41,4,Master,Yes
+E100,48,Female,Sales,25,29600,41,9,PhD,No
+E101,28,Male,IT,5,110756,33,6,Bachelor,No
+E102,34,Male,Sales,27,104581,50,8,PhD,No
+E103,50,Male,Finance,3,32310,59,5,PhD,Yes
+E104,46,Female,IT,22,28271,40,10,Bachelor,No
+E105,29,Male,Finance,25,85547,40,1,Bachelor,Yes
+E106,40,Female,IT,9,61915,49,8,Master,No
+E107,36,Male,Marketing,30,40410,36,6,Bachelor,Yes
+E108,52,Male,IT,10,45806,44,8,Master,No
+E109,52,Female,Finance,17,77194,53,5,High School,Yes
+E110,47,Female,Sales,20,70170,48,10,Bachelor,No
+E111,36,Male,HR,26,86746,44,10,Master,No
+E112,60,Male,IT,11,88193,37,7,High School,No
+E113,59,Female,Marketing,4,68267,44,3,Bachelor,Yes
+E114,44,Male,HR,19,74519,34,3,PhD,Yes
+E115,39,Male,Marketing,12,58889,36,10,High School,No
+E116,41,Male,Marketing,28,23374,35,3,Master,Yes
+E117,32,Female,Sales,6,51899,31,6,Bachelor,No
+E118,27,Male,Finance,27,42549,33,9,High School,No
+E119,60,Male,Sales,26,40417,37,5,Bachelor,Yes
+E120,50,Male,Marketing,23,116718,42,1,PhD,Yes
+E121,41,Female,Finance,10,94645,34,4,Bachelor,Yes
+E122,41,Female,Marketing,9,109061,48,4,Bachelor,Yes
+E123,55,Male,HR,31,117629,33,2,Master,Yes
+E124,33,Male,Finance,25,50317,47,4,PhD,Yes
+E125,26,Female,IT,35,58938,38,4,Bachelor,Yes
+E126,35,Male,Sales,5,73746,46,5,PhD,Yes
+E127,26,Male,Finance,20,86159,32,7,Master,No
+E128,28,Female,Sales,9,54742,40,3,PhD,Yes
+E129,51,Female,Sales,31,82892,41,6,High School,Yes
+E130,36,Female,IT,17,95256,46,2,High School,Yes
+E131,22,Female,IT,28,78646,42,3,Bachelor,Yes
+E132,37,Male,IT,13,114519,44,3,Bachelor,Yes
+E133,49,Female,Finance,10,53865,48,6,PhD,Yes
+E134,56,Female,Sales,14,82230,37,10,Bachelor,No
+E135,31,Female,Finance,20,113227,30,8,Master,No
+E136,51,Male,HR,1,54015,34,5,Bachelor,Yes
+E137,53,Male,HR,15,89558,34,3,Master,Yes
+E138,47,Female,Sales,24,93830,43,5,Master,Yes
+E139,30,Male,HR,28,105088,39,2,Master,Yes
+E140,32,Female,IT,29,91232,53,8,High School,No
+E141,25,Male,HR,29,76101,37,2,PhD,Yes
+E142,24,Female,HR,12,49112,30,2,High School,Yes
+E143,54,Female,Marketing,31,58149,50,4,Master,Yes
+E144,47,Male,Marketing,13,45227,31,9,Bachelor,No
+E145,41,Female,Finance,18,37952,47,7,Master,Yes
+E146,30,Male,HR,4,68774,50,4,Master,Yes
+E147,28,Female,Sales,1,68489,49,10,High School,No
+E148,47,Female,Sales,10,103274,36,5,PhD,No
+E149,37,Female,Marketing,19,46565,48,6,Master,Yes
+E150,52,Female,Finance,23,86760,48,6,Bachelor,Yes
+E151,51,Female,Marketing,4,104645,34,3,PhD,Yes
+E152,25,Female,Finance,31,104418,36,4,Master,Yes
+E153,23,Male,HR,10,100518,34,5,Bachelor,No
+E154,49,Male,Marketing,32,70133,42,4,High School,Yes
+E155,26,Male,HR,15,27042,57,8,Master,Yes
+E156,43,Male,Finance,25,93709,60,2,Master,Yes
+E157,46,Male,Marketing,27,42904,40,4,Master,Yes
+E158,56,Male,HR,27,103779,40,8,High School,No
+E159,23,Female,Sales,3,72614,32,3,High School,Yes
+E160,30,Female,HR,16,51724,36,4,PhD,Yes
+E161,23,Male,Sales,32,48490,45,6,Bachelor,Yes
+E162,32,Female,Finance,15,35068,43,2,PhD,Yes
+E163,26,Female,Sales,9,79127,48,9,Bachelor,No
+E164,57,Male,HR,14,52145,35,2,Master,Yes
+E165,41,Male,HR,15,20543,51,5,Master,Yes
+E166,45,Male,HR,32,60868,30,2,Master,Yes
+E167,27,Female,HR,23,63830,59,8,Bachelor,Yes
+E168,57,Female,Finance,2,29678,55,1,High School,Yes
+E169,28,Female,Finance,12,88597,56,9,High School,No
+E170,57,Male,IT,9,36943,60,10,Bachelor,No
+E171,59,Female,IT,4,78573,30,2,Master,Yes
+E172,54,Male,IT,26,107258,53,8,Master,No
+E173,29,Male,Finance,8,101452,59,9,Master,No
+E174,56,Female,Finance,18,42182,36,4,PhD,Yes
+E175,42,Male,Sales,30,52515,44,7,Bachelor,Yes
+E176,46,Female,IT,34,119364,59,9,Master,No
+E177,57,Male,Marketing,6,77574,51,3,Bachelor,Yes
+E178,52,Female,HR,29,114726,60,2,Master,Yes
+E179,30,Male,Sales,6,100253,60,10,Master,No
+E180,43,Male,IT,27,58752,32,4,High School,Yes
+E181,55,Female,IT,27,102702,31,5,Bachelor,No
+E182,40,Female,Marketing,13,79900,32,4,Bachelor,Yes
+E183,32,Female,HR,20,44182,39,2,PhD,Yes
+E184,44,Male,Finance,28,118599,35,1,Master,Yes
+E185,54,Male,HR,28,77125,35,5,Master,Yes
+E186,41,Male,HR,28,49573,30,1,Master,Yes
+E187,40,Male,Finance,4,45349,54,8,Bachelor,Yes
+E188,23,Male,Sales,9,43340,60,9,High School,Yes
+E189,25,Male,HR,29,82801,51,9,Master,No
+E190,33,Female,Finance,6,23246,57,10,Master,No
+E191,35,Female,Marketing,21,117444,46,10,High School,No
+E192,56,Male,HR,12,58305,55,3,PhD,Yes
+E193,23,Female,HR,20,99943,45,9,PhD,No
+E194,40,Male,Sales,14,96645,45,6,High School,No
+E195,35,Female,Sales,13,58960,45,7,High School,Yes
+E196,60,Female,Finance,14,47078,57,7,High School,Yes
+E197,58,Female,IT,6,105691,36,4,High School,No
+E198,36,Male,HR,16,74052,39,3,High School,Yes
+E199,22,Female,Marketing,16,77026,51,2,High School,Yes
+E200,42,Female,Finance,22,94505,39,8,PhD,No
+E201,46,Male,HR,5,76629,51,2,Master,Yes
+E202,35,Male,Sales,26,42766,49,2,Bachelor,Yes
+E203,41,Female,Marketing,17,94848,35,5,Bachelor,No
+E204,55,Female,Marketing,2,59484,39,5,PhD,Yes
+E205,23,Male,Marketing,3,66851,53,2,Master,Yes
+E206,26,Male,Sales,34,86595,52,10,PhD,No
+E207,55,Male,HR,18,54761,58,6,PhD,Yes
+E208,39,Male,Marketing,12,48176,59,10,PhD,No
+E209,48,Male,Sales,10,55434,43,10,PhD,No
+E210,25,Female,IT,33,113861,31,4,PhD,Yes
+E211,30,Female,IT,23,62375,57,9,Master,No
+E212,60,Male,Sales,11,62754,38,4,Master,Yes
+E213,37,Female,IT,34,118305,57,9,Bachelor,No
+E214,42,Female,Marketing,22,116398,43,6,PhD,No
+E215,53,Male,Marketing,6,69681,47,3,Master,Yes
+E216,53,Male,IT,18,35441,33,3,PhD,Yes
+E217,44,Male,IT,4,102671,55,4,Master,Yes
+E218,26,Female,Sales,27,27167,52,8,Bachelor,Yes
+E219,54,Male,Sales,13,88553,35,3,High School,Yes
+E220,22,Male,Sales,15,64331,31,9,Bachelor,No
+E221,52,Female,IT,11,62182,31,3,PhD,Yes
+E222,37,Male,IT,4,103126,47,2,High School,Yes
+E223,57,Male,IT,9,108842,58,8,PhD,No
+E224,51,Male,Sales,14,28581,50,3,High School,Yes
+E225,46,Male,HR,33,119373,57,2,Master,Yes
+E226,60,Male,Finance,29,90683,58,8,PhD,No
+E227,41,Male,HR,26,83676,53,4,High School,Yes
+E228,60,Female,IT,32,46584,42,6,Master,Yes
+E229,30,Female,Sales,3,118798,54,7,High School,No
+E230,51,Female,Marketing,23,61553,53,8,High School,Yes
+E231,57,Female,Sales,11,74453,43,7,PhD,No
+E232,55,Female,IT,23,86755,45,4,PhD,Yes
+E233,43,Female,Sales,17,61277,37,4,High School,Yes
+E234,35,Female,Marketing,27,114910,31,8,Bachelor,No
+E235,50,Female,Sales,0,79374,31,5,High School,No
+E236,47,Male,IT,11,56686,50,3,High School,Yes
+E237,31,Male,IT,21,87587,59,4,PhD,Yes
+E238,53,Female,HR,34,31238,39,5,Bachelor,Yes
+E239,46,Female,Marketing,3,32656,33,4,PhD,Yes
+E240,25,Male,HR,24,105369,59,10,High School,No
+E241,42,Female,Sales,18,27083,30,9,Bachelor,No
+E242,33,Female,Marketing,17,114734,41,6,Master,No
+E243,48,Female,IT,33,29030,30,7,Master,Yes
+E244,25,Male,IT,26,40901,40,6,PhD,Yes
+E245,30,Male,HR,21,60535,36,7,PhD,No
+E246,55,Female,Marketing,34,102449,46,6,Master,Yes
+E247,45,Male,Sales,23,108601,30,3,PhD,Yes
+E248,24,Male,Sales,4,36410,36,4,PhD,Yes
+E249,32,Male,HR,34,86167,31,1,Bachelor,Yes
+E250,32,Male,Finance,14,100285,36,8,Bachelor,No
+E251,24,Male,Finance,23,51588,52,2,PhD,Yes
+E252,48,Female,IT,2,27789,52,1,Master,Yes
+E253,58,Female,IT,2,82545,52,10,Master,No
+E254,46,Male,IT,23,51527,44,5,Master,Yes
+E255,30,Male,Finance,1,42837,57,8,High School,Yes
+E256,52,Female,Marketing,10,75145,50,7,Master,No
+E257,52,Female,IT,23,113799,49,5,Master,Yes
+E258,56,Female,Marketing,17,119583,51,7,Bachelor,No
+E259,58,Male,Marketing,1,116435,35,6,High School,No
+E260,52,Female,Sales,19,62237,54,10,High School,No
+E261,38,Male,Marketing,17,66964,30,8,Master,No
+E262,26,Female,HR,26,116410,31,1,PhD,Yes
+E263,27,Female,HR,8,95151,36,5,PhD,No
+E264,27,Female,Sales,0,81998,49,6,PhD,No
+E265,29,Female,Marketing,13,104504,40,4,Master,Yes
+E266,26,Female,Marketing,27,73699,53,4,Master,Yes
+E267,33,Male,IT,32,54830,38,10,Master,No
+E268,36,Female,Sales,8,83307,52,2,Master,Yes
+E269,31,Male,Marketing,25,30346,45,2,Bachelor,Yes
+E270,52,Female,Sales,4,44944,57,10,Master,No
+E271,44,Female,Sales,35,46520,42,8,PhD,Yes
+E272,59,Female,HR,27,114299,41,7,PhD,No
+E273,26,Female,Finance,18,48778,34,8,PhD,No
+E274,55,Female,IT,0,80126,46,10,Master,No
+E275,53,Male,IT,24,29247,48,5,High School,Yes
+E276,25,Male,Sales,19,52012,36,9,High School,No
+E277,31,Male,HR,29,102938,32,8,Master,No
+E278,29,Male,IT,28,42749,32,2,Bachelor,Yes
+E279,24,Female,HR,0,55299,57,2,Bachelor,Yes
+E280,42,Male,IT,31,32210,33,4,Master,Yes
+E281,47,Female,Marketing,27,46095,55,2,Master,Yes
+E282,29,Male,Marketing,14,57263,32,3,High School,Yes
+E283,49,Female,Finance,9,77001,39,6,PhD,No
+E284,60,Female,Marketing,13,84644,35,8,Master,No
+E285,46,Female,IT,3,71295,57,6,Master,Yes
+E286,38,Female,Marketing,10,52237,33,7,High School,No
+E287,30,Male,HR,30,64652,48,4,PhD,Yes
+E288,43,Female,Finance,17,49542,58,8,Master,Yes
+E289,52,Male,IT,7,106805,48,4,Bachelor,Yes
+E290,25,Male,HR,14,114246,43,2,PhD,Yes
+E291,22,Female,IT,8,107346,53,5,High School,Yes
+E292,43,Female,HR,20,112225,30,7,Master,No
+E293,39,Female,HR,31,25858,48,5,Bachelor,Yes
+E294,31,Female,Sales,7,75796,45,9,Master,No
+E295,32,Male,Marketing,14,103911,58,8,High School,No
+E296,59,Male,HR,27,79442,41,1,Bachelor,Yes
+E297,50,Male,IT,8,93527,52,9,Master,No
+E298,48,Male,Finance,9,52236,38,2,High School,Yes
+E299,42,Male,Sales,30,53189,49,1,High School,Yes
+E300,27,Male,Finance,10,72471,38,10,Bachelor,No

@@ -1,0 +1,301 @@
+Age,Gender,Department,Years_of_Experience,Monthly_Salary,Work_Hours_Per_Week,Job_Satisfaction_Score,Education_Level,Attrition
+25,Female,Sales,26,54937,33,1,PhD,Yes
+56,Female,IT,3,40927,34,6,Master,Yes
+37,Male,Sales,27,31483,58,10,PhD,Yes
+26,Male,IT,28,33374,58,1,High School,Yes
+31,Male,Sales,18,76444,48,8,Master,No
+52,Male,IT,21,88376,55,8,Bachelor,No
+60,Female,Sales,25,104692,46,7,PhD,No
+55,Female,IT,32,24173,57,3,High School,Yes
+53,Female,HR,21,64160,47,7,High School,Yes
+51,Female,Marketing,21,22137,36,10,High School,No
+45,Male,IT,14,73178,47,9,High School,No
+40,Female,HR,34,83414,35,3,PhD,Yes
+46,Female,Sales,0,37659,44,4,High School,Yes
+38,Female,IT,27,103134,43,1,High School,Yes
+26,Female,Sales,5,76780,58,1,PhD,Yes
+26,Female,Sales,20,54411,60,8,High School,Yes
+57,Female,Finance,22,23118,50,3,PhD,Yes
+26,Male,IT,15,117532,32,1,PhD,Yes
+56,Female,HR,18,71020,41,3,Master,Yes
+55,Male,HR,24,76646,31,3,PhD,Yes
+23,Female,Finance,28,59820,43,1,Bachelor,Yes
+55,Female,Marketing,32,92951,34,6,High School,No
+56,Female,HR,21,32170,38,9,Bachelor,No
+35,Female,IT,25,25639,60,9,High School,Yes
+34,Male,Sales,12,55160,48,4,High School,Yes
+60,Female,Sales,21,92683,47,3,Bachelor,Yes
+52,Female,Finance,1,53666,52,10,PhD,No
+43,Female,HR,32,36528,49,1,PhD,Yes
+43,Male,Sales,23,80392,41,7,Master,No
+44,Male,Finance,21,118790,36,3,PhD,Yes
+25,Female,Finance,32,54796,56,3,PhD,Yes
+45,Male,IT,7,54788,46,10,Master,No
+25,Female,Sales,24,59126,33,8,Master,No
+37,Female,IT,28,93762,48,6,Bachelor,Yes
+51,Female,IT,3,43882,33,1,PhD,Yes
+53,Male,Finance,34,25604,45,9,Bachelor,Yes
+42,Female,HR,2,80739,46,10,Master,No
+59,Male,IT,24,49828,52,2,Master,Yes
+40,Male,Finance,22,75702,31,10,High School,No
+53,Male,HR,2,55317,46,3,Bachelor,Yes
+41,Female,Finance,14,57020,46,2,High School,Yes
+50,Female,HR,33,28883,50,7,PhD,Yes
+50,Male,Sales,27,119837,50,7,Master,No
+31,Female,HR,12,47738,37,1,Bachelor,Yes
+35,Male,Finance,1,21436,43,6,High School,Yes
+24,Male,Finance,18,44369,39,2,Master,Yes
+42,Male,Marketing,1,118128,41,3,PhD,Yes
+36,Female,HR,32,106824,59,7,PhD,Yes
+57,Male,Finance,4,85134,57,1,Master,Yes
+30,Female,Sales,8,35991,44,6,High School,Yes
+50,Female,IT,23,47967,42,1,High School,Yes
+54,Male,Marketing,20,116486,32,4,PhD,No
+33,Female,HR,30,38425,57,1,Bachelor,Yes
+27,Female,Sales,6,39190,37,8,PhD,No
+34,Female,Sales,3,39883,33,8,High School,No
+30,Male,IT,28,47046,56,4,Bachelor,Yes
+49,Female,HR,5,108509,30,5,Master,No
+47,Female,HR,3,27596,47,2,High School,Yes
+37,Female,HR,8,93051,55,1,Master,Yes
+48,Female,IT,8,74639,58,1,Master,Yes
+44,Female,Sales,22,86369,54,1,Master,Yes
+27,Female,HR,20,78290,57,2,Bachelor,Yes
+47,Male,HR,13,114672,41,7,PhD,No
+40,Male,Finance,1,54126,53,1,Bachelor,Yes
+34,Female,HR,6,37875,52,10,High School,No
+39,Male,Sales,23,27442,59,5,Master,Yes
+30,Female,Finance,5,101405,38,9,High School,No
+56,Male,IT,18,103622,57,5,PhD,Yes
+37,Male,Sales,7,101175,33,8,PhD,No
+44,Male,HR,24,20045,43,4,Bachelor,Yes
+22,Female,HR,5,42891,47,5,PhD,Yes
+32,Female,IT,4,23123,33,10,PhD,No
+39,Male,Marketing,12,60675,39,10,Master,No
+23,Male,IT,18,46209,43,4,PhD,Yes
+24,Female,Sales,9,42302,51,1,Bachelor,Yes
+26,Female,Marketing,12,72523,48,7,Master,No
+26,Male,Sales,28,25600,60,9,Master,Yes
+23,Male,Sales,9,104387,46,2,High School,Yes
+48,Female,Marketing,24,63746,51,3,PhD,Yes
+49,Male,Sales,2,48310,34,3,Master,Yes
+45,Female,IT,18,73867,57,3,High School,Yes
+22,Male,Marketing,6,79512,59,4,PhD,Yes
+23,Female,IT,29,68952,50,5,Master,Yes
+34,Male,Sales,23,26866,48,2,PhD,Yes
+45,Female,HR,6,106154,49,2,Bachelor,Yes
+58,Female,HR,32,109080,52,2,PhD,Yes
+55,Male,Marketing,31,63941,40,10,PhD,No
+39,Female,Finance,11,50838,33,1,Bachelor,Yes
+45,Male,HR,9,105071,35,7,Bachelor,No
+57,Male,Marketing,11,83688,46,1,PhD,Yes
+31,Female,IT,32,103684,44,4,High School,Yes
+49,Female,Finance,20,26197,50,7,PhD,Yes
+27,Female,Finance,29,21896,33,1,Master,Yes
+45,Female,HR,35,111087,51,9,PhD,No
+59,Female,HR,2,44202,34,8,Bachelor,No
+52,Female,Sales,22,105069,59,3,Master,Yes
+44,Female,Sales,22,46978,55,1,High School,Yes
+57,Male,Marketing,0,98636,45,9,PhD,No
+47,Female,Sales,12,44045,41,4,Master,Yes
+48,Female,Sales,25,29600,41,9,PhD,No
+28,Male,IT,5,110756,33,6,Bachelor,No
+34,Male,Sales,27,104581,50,8,PhD,No
+50,Male,Finance,3,32310,59,5,PhD,Yes
+46,Female,IT,22,28271,40,10,Bachelor,No
+29,Male,Finance,25,85547,40,1,Bachelor,Yes
+40,Female,IT,9,61915,49,8,Master,No
+36,Male,Marketing,30,40410,36,6,Bachelor,Yes
+52,Male,IT,10,45806,44,8,Master,No
+52,Female,Finance,17,77194,53,5,High School,Yes
+47,Female,Sales,20,70170,48,10,Bachelor,No
+36,Male,HR,26,86746,44,10,Master,No
+60,Male,IT,11,88193,37,7,High School,No
+59,Female,Marketing,4,68267,44,3,Bachelor,Yes
+44,Male,HR,19,74519,34,3,PhD,Yes
+39,Male,Marketing,12,58889,36,10,High School,No
+41,Male,Marketing,28,23374,35,3,Master,Yes
+32,Female,Sales,6,51899,31,6,Bachelor,No
+27,Male,Finance,27,42549,33,9,High School,No
+60,Male,Sales,26,40417,37,5,Bachelor,Yes
+50,Male,Marketing,23,116718,42,1,PhD,Yes
+41,Female,Finance,10,94645,34,4,Bachelor,Yes
+41,Female,Marketing,9,109061,48,4,Bachelor,Yes
+55,Male,HR,31,117629,33,2,Master,Yes
+33,Male,Finance,25,50317,47,4,PhD,Yes
+26,Female,IT,35,58938,38,4,Bachelor,Yes
+35,Male,Sales,5,73746,46,5,PhD,Yes
+26,Male,Finance,20,86159,32,7,Master,No
+28,Female,Sales,9,54742,40,3,PhD,Yes
+51,Female,Sales,31,82892,41,6,High School,Yes
+36,Female,IT,17,95256,46,2,High School,Yes
+22,Female,IT,28,78646,42,3,Bachelor,Yes
+37,Male,IT,13,114519,44,3,Bachelor,Yes
+49,Female,Finance,10,53865,48,6,PhD,Yes
+56,Female,Sales,14,82230,37,10,Bachelor,No
+31,Female,Finance,20,113227,30,8,Master,No
+51,Male,HR,1,54015,34,5,Bachelor,Yes
+53,Male,HR,15,89558,34,3,Master,Yes
+47,Female,Sales,24,93830,43,5,Master,Yes
+30,Male,HR,28,105088,39,2,Master,Yes
+32,Female,IT,29,91232,53,8,High School,No
+25,Male,HR,29,76101,37,2,PhD,Yes
+24,Female,HR,12,49112,30,2,High School,Yes
+54,Female,Marketing,31,58149,50,4,Master,Yes
+47,Male,Marketing,13,45227,31,9,Bachelor,No
+41,Female,Finance,18,37952,47,7,Master,Yes
+30,Male,HR,4,68774,50,4,Master,Yes
+28,Female,Sales,1,68489,49,10,High School,No
+47,Female,Sales,10,103274,36,5,PhD,No
+37,Female,Marketing,19,46565,48,6,Master,Yes
+52,Female,Finance,23,86760,48,6,Bachelor,Yes
+51,Female,Marketing,4,104645,34,3,PhD,Yes
+25,Female,Finance,31,104418,36,4,Master,Yes
+23,Male,HR,10,100518,34,5,Bachelor,No
+49,Male,Marketing,32,70133,42,4,High School,Yes
+26,Male,HR,15,27042,57,8,Master,Yes
+43,Male,Finance,25,93709,60,2,Master,Yes
+46,Male,Marketing,27,42904,40,4,Master,Yes
+56,Male,HR,27,103779,40,8,High School,No
+23,Female,Sales,3,72614,32,3,High School,Yes
+30,Female,HR,16,51724,36,4,PhD,Yes
+23,Male,Sales,32,48490,45,6,Bachelor,Yes
+32,Female,Finance,15,35068,43,2,PhD,Yes
+26,Female,Sales,9,79127,48,9,Bachelor,No
+57,Male,HR,14,52145,35,2,Master,Yes
+41,Male,HR,15,20543,51,5,Master,Yes
+45,Male,HR,32,60868,30,2,Master,Yes
+27,Female,HR,23,63830,59,8,Bachelor,Yes
+57,Female,Finance,2,29678,55,1,High School,Yes
+28,Female,Finance,12,88597,56,9,High School,No
+57,Male,IT,9,36943,60,10,Bachelor,No
+59,Female,IT,4,78573,30,2,Master,Yes
+54,Male,IT,26,107258,53,8,Master,No
+29,Male,Finance,8,101452,59,9,Master,No
+56,Female,Finance,18,42182,36,4,PhD,Yes
+42,Male,Sales,30,52515,44,7,Bachelor,Yes
+46,Female,IT,34,119364,59,9,Master,No
+57,Male,Marketing,6,77574,51,3,Bachelor,Yes
+52,Female,HR,29,114726,60,2,Master,Yes
+30,Male,Sales,6,100253,60,10,Master,No
+43,Male,IT,27,58752,32,4,High School,Yes
+55,Female,IT,27,102702,31,5,Bachelor,No
+40,Female,Marketing,13,79900,32,4,Bachelor,Yes
+32,Female,HR,20,44182,39,2,PhD,Yes
+44,Male,Finance,28,118599,35,1,Master,Yes
+54,Male,HR,28,77125,35,5,Master,Yes
+41,Male,HR,28,49573,30,1,Master,Yes
+40,Male,Finance,4,45349,54,8,Bachelor,Yes
+23,Male,Sales,9,43340,60,9,High School,Yes
+25,Male,HR,29,82801,51,9,Master,No
+33,Female,Finance,6,23246,57,10,Master,No
+35,Female,Marketing,21,117444,46,10,High School,No
+56,Male,HR,12,58305,55,3,PhD,Yes
+23,Female,HR,20,99943,45,9,PhD,No
+40,Male,Sales,14,96645,45,6,High School,No
+35,Female,Sales,13,58960,45,7,High School,Yes
+60,Female,Finance,14,47078,57,7,High School,Yes
+58,Female,IT,6,105691,36,4,High School,No
+36,Male,HR,16,74052,39,3,High School,Yes
+22,Female,Marketing,16,77026,51,2,High School,Yes
+42,Female,Finance,22,94505,39,8,PhD,No
+46,Male,HR,5,76629,51,2,Master,Yes
+35,Male,Sales,26,42766,49,2,Bachelor,Yes
+41,Female,Marketing,17,94848,35,5,Bachelor,No
+55,Female,Marketing,2,59484,39,5,PhD,Yes
+23,Male,Marketing,3,66851,53,2,Master,Yes
+26,Male,Sales,34,86595,52,10,PhD,No
+55,Male,HR,18,54761,58,6,PhD,Yes
+39,Male,Marketing,12,48176,59,10,PhD,No
+48,Male,Sales,10,55434,43,10,PhD,No
+25,Female,IT,33,113861,31,4,PhD,Yes
+30,Female,IT,23,62375,57,9,Master,No
+60,Male,Sales,11,62754,38,4,Master,Yes
+37,Female,IT,34,118305,57,9,Bachelor,No
+42,Female,Marketing,22,116398,43,6,PhD,No
+53,Male,Marketing,6,69681,47,3,Master,Yes
+53,Male,IT,18,35441,33,3,PhD,Yes
+44,Male,IT,4,102671,55,4,Master,Yes
+26,Female,Sales,27,27167,52,8,Bachelor,Yes
+54,Male,Sales,13,88553,35,3,High School,Yes
+22,Male,Sales,15,64331,31,9,Bachelor,No
+52,Female,IT,11,62182,31,3,PhD,Yes
+37,Male,IT,4,103126,47,2,High School,Yes
+57,Male,IT,9,108842,58,8,PhD,No
+51,Male,Sales,14,28581,50,3,High School,Yes
+46,Male,HR,33,119373,57,2,Master,Yes
+60,Male,Finance,29,90683,58,8,PhD,No
+41,Male,HR,26,83676,53,4,High School,Yes
+60,Female,IT,32,46584,42,6,Master,Yes
+30,Female,Sales,3,118798,54,7,High School,No
+51,Female,Marketing,23,61553,53,8,High School,Yes
+57,Female,Sales,11,74453,43,7,PhD,No
+55,Female,IT,23,86755,45,4,PhD,Yes
+43,Female,Sales,17,61277,37,4,High School,Yes
+35,Female,Marketing,27,114910,31,8,Bachelor,No
+50,Female,Sales,0,79374,31,5,High School,No
+47,Male,IT,11,56686,50,3,High School,Yes
+31,Male,IT,21,87587,59,4,PhD,Yes
+53,Female,HR,34,31238,39,5,Bachelor,Yes
+46,Female,Marketing,3,32656,33,4,PhD,Yes
+25,Male,HR,24,105369,59,10,High School,No
+42,Female,Sales,18,27083,30,9,Bachelor,No
+33,Female,Marketing,17,114734,41,6,Master,No
+48,Female,IT,33,29030,30,7,Master,Yes
+25,Male,IT,26,40901,40,6,PhD,Yes
+30,Male,HR,21,60535,36,7,PhD,No
+55,Female,Marketing,34,102449,46,6,Master,Yes
+45,Male,Sales,23,108601,30,3,PhD,Yes
+24,Male,Sales,4,36410,36,4,PhD,Yes
+32,Male,HR,34,86167,31,1,Bachelor,Yes
+32,Male,Finance,14,100285,36,8,Bachelor,No
+24,Male,Finance,23,51588,52,2,PhD,Yes
+48,Female,IT,2,27789,52,1,Master,Yes
+58,Female,IT,2,82545,52,10,Master,No
+46,Male,IT,23,51527,44,5,Master,Yes
+30,Male,Finance,1,42837,57,8,High School,Yes
+52,Female,Marketing,10,75145,50,7,Master,No
+52,Female,IT,23,113799,49,5,Master,Yes
+56,Female,Marketing,17,119583,51,7,Bachelor,No
+58,Male,Marketing,1,116435,35,6,High School,No
+52,Female,Sales,19,62237,54,10,High School,No
+38,Male,Marketing,17,66964,30,8,Master,No
+26,Female,HR,26,116410,31,1,PhD,Yes
+27,Female,HR,8,95151,36,5,PhD,No
+27,Female,Sales,0,81998,49,6,PhD,No
+29,Female,Marketing,13,104504,40,4,Master,Yes
+26,Female,Marketing,27,73699,53,4,Master,Yes
+33,Male,IT,32,54830,38,10,Master,No
+36,Female,Sales,8,83307,52,2,Master,Yes
+31,Male,Marketing,25,30346,45,2,Bachelor,Yes
+52,Female,Sales,4,44944,57,10,Master,No
+44,Female,Sales,35,46520,42,8,PhD,Yes
+59,Female,HR,27,114299,41,7,PhD,No
+26,Female,Finance,18,48778,34,8,PhD,No
+55,Female,IT,0,80126,46,10,Master,No
+53,Male,IT,24,29247,48,5,High School,Yes
+25,Male,Sales,19,52012,36,9,High School,No
+31,Male,HR,29,102938,32,8,Master,No
+29,Male,IT,28,42749,32,2,Bachelor,Yes
+24,Female,HR,0,55299,57,2,Bachelor,Yes
+42,Male,IT,31,32210,33,4,Master,Yes
+47,Female,Marketing,27,46095,55,2,Master,Yes
+29,Male,Marketing,14,57263,32,3,High School,Yes
+49,Female,Finance,9,77001,39,6,PhD,No
+60,Female,Marketing,13,84644,35,8,Master,No
+46,Female,IT,3,71295,57,6,Master,Yes
+38,Female,Marketing,10,52237,33,7,High School,No
+30,Male,HR,30,64652,48,4,PhD,Yes
+43,Female,Finance,17,49542,58,8,Master,Yes
+52,Male,IT,7,106805,48,4,Bachelor,Yes
+25,Male,HR,14,114246,43,2,PhD,Yes
+22,Female,IT,8,107346,53,5,High School,Yes
+43,Female,HR,20,112225,30,7,Master,No
+39,Female,HR,31,25858,48,5,Bachelor,Yes
+31,Female,Sales,7,75796,45,9,Master,No
+32,Male,Marketing,14,103911,58,8,High School,No
+59,Male,HR,27,79442,41,1,Bachelor,Yes
+50,Male,IT,8,93527,52,9,Master,No
+48,Male,Finance,9,52236,38,2,High School,Yes
+42,Male,Sales,30,53189,49,1,High School,Yes
+27,Male,Finance,10,72471,38,10,Bachelor,No
