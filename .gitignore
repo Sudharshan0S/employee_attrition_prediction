@@ -2,4 +2,5 @@ venv/
 __pycache__/
 *.pyc
 *.pkl
+*.npy
 .ipynb_checkpoints/
